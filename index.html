@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Verdict</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="head">
+      <h1>Aura&nbsp;Verdict</h1>
+      <p class="tag">Type what you just did. The cosmos will settle the score.</p>
+    </header>
+
+    <section class="scoreboard" aria-live="polite">
+      <div class="total-wrap">
+        <span class="total-label">Total Aura</span>
+        <span id="total" class="total">0</span>
+      </div>
+      <div class="rank-wrap">
+        <span id="rank-glyph" class="rank-glyph">·</span>
+        <span id="rank" class="rank">Neutral</span>
+      </div>
+    </section>
+
+    <form id="form" class="input-row" autocomplete="off">
+      <input
+        id="deed"
+        class="deed"
+        type="text"
+        maxlength="140"
+        placeholder="e.g. woke up at 5am and cleaned the whole kitchen"
+        aria-label="What did you just do?"
+      />
+      <button id="judge" class="judge-btn" type="submit">Judge me</button>
+    </form>
+
+    <section id="verdict" class="verdict hidden" aria-live="polite">
+      <div id="delta" class="delta">+0</div>
+      <div id="line" class="line"></div>
+      <div id="tags" class="tags"></div>
+    </section>
+
+    <section class="log-wrap">
+      <div class="log-head">
+        <h2>Aura Log</h2>
+        <button id="reset" class="reset-btn" type="button">Reset</button>
+      </div>
+      <ul id="log" class="log"></ul>
+    </section>
+
+    <footer class="foot">
+      <em>aura</em> — Latin: breeze, gentle air; a gleam or radiance.
+    </footer>
+  </main>
+
+  <script src="aura.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
